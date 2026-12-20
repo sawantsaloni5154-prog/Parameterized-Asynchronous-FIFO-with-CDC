@@ -1,0 +1,67 @@
+$date
+	Sat Dec 19 19:33:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 4 ! dout [3:0] $end
+$var parameter 32 " WIDTH $end
+$var reg 1 # clk $end
+$var reg 4 $ din [3:0] $end
+$var reg 1 % rst $end
+$scope module DUT $end
+$var wire 1 # clk $end
+$var wire 4 & din [3:0] $end
+$var wire 1 % rst $end
+$var parameter 32 ' WIDTH $end
+$var reg 4 ( Q1 [3:0] $end
+$var reg 4 ) dout [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11 '
+b11 "
+$end
+#0
+$dumpvars
+b0 )
+b0 (
+b0 &
+0%
+b0 $
+0#
+b0 !
+$end
+#5
+1#
+#10
+b1 $
+b1 &
+1%
+0#
+#15
+b1 (
+1#
+#20
+b1011 $
+b1011 &
+0#
+#25
+b1 !
+b1 )
+b1011 (
+1#
+#30
+0#
+#35
+b1011 !
+b1011 )
+1#
+#40
+0#

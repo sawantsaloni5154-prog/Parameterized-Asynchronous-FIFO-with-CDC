@@ -1,0 +1,180 @@
+$date
+	Sat Dec 19 22:28:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 4 ! g_wptr [3:0] $end
+$var wire 1 " full $end
+$var wire 4 # b_wptr [3:0] $end
+$var parameter 32 $ ptr_width $end
+$var reg 4 % g_rptr_sync [3:0] $end
+$var reg 1 & w_en $end
+$var reg 1 ' w_rst $end
+$var reg 1 ( wclk $end
+$scope module DUT $end
+$var wire 4 ) g_rptr_sync [3:0] $end
+$var wire 4 * g_wptr_next [3:0] $end
+$var wire 1 & w_en $end
+$var wire 1 ' w_rst $end
+$var wire 1 ( wclk $end
+$var wire 1 + wfull $end
+$var wire 4 , b_wptr_next [3:0] $end
+$var parameter 32 - ptr_width $end
+$var reg 4 . b_wptr [3:0] $end
+$var reg 1 " full $end
+$var reg 4 / g_wptr [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11 -
+b11 $
+$end
+#0
+$dumpvars
+b0 /
+b0 .
+b0 ,
+0+
+b0 *
+b0 )
+0(
+0'
+0&
+b0 %
+b0 #
+0"
+b0 !
+$end
+#5
+1(
+#10
+b1 *
+b1 ,
+1&
+1'
+0(
+#15
+b11 *
+b1 !
+b1 /
+b10 ,
+b1 #
+b1 .
+1(
+#20
+0(
+#25
+b10 *
+b11 !
+b11 /
+b11 ,
+b10 #
+b10 .
+1(
+#30
+0(
+#35
+b110 *
+b10 !
+b10 /
+b100 ,
+b11 #
+b11 .
+1(
+#40
+0(
+#45
+b111 *
+b110 !
+b110 /
+b101 ,
+b100 #
+b100 .
+1(
+#50
+0(
+#55
+b101 *
+b111 !
+b111 /
+b110 ,
+b101 #
+b101 .
+1(
+#60
+0(
+#65
+b100 *
+b101 !
+b101 /
+b111 ,
+b110 #
+b110 .
+1(
+#70
+0(
+#75
+1+
+b1100 *
+b100 !
+b100 /
+b1000 ,
+b111 #
+b111 .
+1(
+#80
+0(
+#85
+1+
+b1100 *
+1"
+b1100 !
+b1100 /
+b1000 ,
+b1000 #
+b1000 .
+1(
+#90
+0(
+#95
+1(
+#100
+0(
+#105
+1(
+#110
+0+
+b1 %
+b1 )
+0(
+#115
+1+
+b1101 *
+b1001 ,
+0"
+1(
+#120
+0(
+#125
+1+
+b1101 *
+1"
+b1101 !
+b1101 /
+b1001 ,
+b1001 #
+b1001 .
+1(
+#130
+0(
+#135
+1(
+#140
+0(
